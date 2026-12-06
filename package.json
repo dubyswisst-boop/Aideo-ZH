@@ -1,11 +1,11 @@
 {
   "name": "aideo",
   "productName": "Aideo Music Player",
-  "description": "Modern, lightweight open-source Windows 10 & 11 desktop music player with studio-grade sound, bit-perfect WASAPI Exclusive playback, synchronized karaoke lyrics, and YouTube Music streaming.",
-  "homepage": "https://alirull18.github.io/Aideo-Music-Player/",
+  "description": "Unofficial community Simplified Chinese edition of Aideo Music Player, with localized UI, typography, and Windows desktop experience.",
+  "homepage": "https://github.com/dubyswisst-boop/Aideo-ZH#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Alirull18/Aideo-Music-Player.git"
+    "url": "https://github.com/dubyswisst-boop/Aideo-ZH.git"
   },
   "keywords": [
     "aideo",
@@ -23,7 +23,11 @@
     "autoeq",
     "tauri",
     "rust",
-    "open-source"
+    "open-source",
+    "aideo-zh",
+    "chinese-localization",
+    "zh-cn",
+    "community-edition"
   ],
   "private": true,
   "version": "0.9.12",
@@ -37,7 +41,7 @@
     "lint": "tsc --noEmit",
     "test": "vitest run src/test",
     "test:unit": "vitest run src/test",
-    "check:locales": "node --experimental-strip-types scripts/audit-localization.mjs \u0026\u0026 node scripts/audit-native-localization.mjs",
+    "check:locales": "node --experimental-strip-types scripts/audit-localization.mjs && node scripts/audit-native-localization.mjs",
     "pack:notebooklm": "node scripts/export-notebooklm-pack.mjs",
     "auth:notebooklm": "node scripts/auth-notebooklm.mjs"
   },
